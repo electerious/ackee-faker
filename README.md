@@ -18,12 +18,10 @@ A script that runs continuously thanks to GitHub Actions and fills the Ackee dem
 
 ### 1. Install dependencies
 
-ackee-faker dependents on …
+ackee-faker requires
 
-- [Node.js](https://nodejs.org/en/) (v24 or higher)
+- [Node.js](https://nodejs.org/en/) (v24.15.0 or higher)
 - [npm](https://www.npmjs.com)
-
-Make sure to install and update all dependencies before you continue. The installation instructions for the individual dependencies can be found on the linked websites.
 
 ### 2. Create the configuration
 
@@ -39,7 +37,7 @@ ACKEE_TOKEN=5c5411b0-ef80-425b-8e80-e8c4a76fcad6
 Install all required dependencies.
 
 ```sh
-npm install
+npm ci
 ```
 
 ### 4. Run ackee-faker
