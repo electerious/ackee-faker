@@ -30,10 +30,10 @@
     "test": "npm run lint"
   },
   "dependencies": {
-    "user-agents": "^2.1.291"
+    "user-agents": "^2.1.292"
   },
   "devDependencies": {
-    "@electerious/eslint-config": "^7.0.0",
+    "@electerious/eslint-config": "^7.0.1",
     "@electerious/prettier-config": "^6.0.0",
     "eslint": "^10.17.0",
     "prettier": "^3.10.3"
